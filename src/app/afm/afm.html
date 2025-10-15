@@ -1,0 +1,97 @@
+<h3>AFM Configuration</h3>
+
+<mat-card *ngIf="res">
+  <mat-accordion>
+    <!-- Outer Panel -->
+    <mat-expansion-panel>
+      <mat-expansion-panel-header>
+        <mat-panel-title>
+          GL Specific Configuration
+        </mat-panel-title>
+      </mat-expansion-panel-header>
+
+      <!-- Inner Accordion with 3 panels -->
+      <mat-accordion>
+        <!-- Beans.xml -->
+        <mat-expansion-panel>
+          <mat-expansion-panel-header>
+            <mat-panel-title>Beans.xml</mat-panel-title>
+          </mat-expansion-panel-header>
+
+          <!-- Copy button -->
+          <button mat-icon-button class="copy-btn" (click)="copyToClipboard(res?.AFM_inner_beans)">
+            <mat-icon>content_copy</mat-icon>
+          </button>
+
+          <!-- Content -->
+          <div class="box">
+            <pre>{{ res?.AFM_inner_beans }}</pre>
+          </div>
+        </mat-expansion-panel>
+
+        <!-- custom.properties -->
+        <mat-expansion-panel>
+          <mat-expansion-panel-header>
+            <mat-panel-title>custom.properties</mat-panel-title>
+          </mat-expansion-panel-header>
+
+          <!-- Copy button -->
+          <button mat-icon-button class="copy-btn" (click)="copyToClipboard(res?.AFM_inner_custom)">
+            <mat-icon>content_copy</mat-icon>
+          </button>
+
+          <div class="box">
+            <pre>{{ res?.AFM_inner_custom }}</pre>
+          </div>
+        </mat-expansion-panel>
+
+        <!-- matchingrule.txt -->
+        <mat-expansion-panel>
+          <mat-expansion-panel-header>
+            <mat-panel-title>matchingrule.txt</mat-panel-title>
+          </mat-expansion-panel-header>
+
+          <!-- Copy button -->
+          <button mat-icon-button class="copy-btn" (click)="copyToClipboard(res?.AFM_inner_matching)">
+            <mat-icon>content_copy</mat-icon>
+          </button>
+          
+          <div class="box">
+            <pre>{{ res?.AFM_inner_matching }}</pre>
+          </div>
+        </mat-expansion-panel>
+      </mat-accordion>
+    </mat-expansion-panel>
+    <!-- Beans.xml -->
+    <mat-expansion-panel>
+      <mat-expansion-panel-header>
+        <mat-panel-title>Beans.xml</mat-panel-title>
+      </mat-expansion-panel-header>
+          
+          <!-- Copy button -->
+          <button mat-icon-button class="copy-btn" (click)="copyToClipboard(res?.AFM_outer_beans)">
+            <mat-icon>content_copy</mat-icon>
+          </button>
+          
+      <div class="box">
+        <pre>{{ res?.AFM_outer_beans }}</pre>
+      </div>
+    </mat-expansion-panel>
+
+    <!-- custom.properties -->
+    <mat-expansion-panel>
+      <mat-expansion-panel-header>
+        <mat-panel-title>custom.properties</mat-panel-title>
+      </mat-expansion-panel-header>
+          
+          <!-- Copy button -->
+          <button mat-icon-button class="copy-btn" (click)="copyToClipboard(res?.AFM_outer_custom)">
+            <mat-icon>content_copy</mat-icon>
+          </button>
+          
+      <div class="box">
+        <pre>{{ res?.AFM_outer_custom }}</pre>
+      </div>
+    </mat-expansion-panel>
+  </mat-accordion>
+</mat-card>

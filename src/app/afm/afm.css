@@ -1,0 +1,146 @@
+h3{
+    text-align: center;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    color: #333;
+    margin-top: 20px;
+}
+/* Container padding */
+mat-accordion {
+  display: block;
+  max-width: 600px;
+  margin: 20px auto;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/* Each panel */
+mat-expansion-panel {
+  border-radius: 12px;
+  margin-bottom: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hover effect */
+mat-expansion-panel:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+/* Header styling */
+mat-expansion-panel-header {
+  background: #c7c8cb;
+  color: #fff;
+  padding: 14px 18px;
+}
+
+/* Title and description */
+mat-panel-title {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+mat-panel-description {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* Content inside panel */
+mat-expansion-panel p {
+  padding: 16px;
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #333;
+  background: #fafafa;
+}
+
+/* Smooth expand/collapse */
+.mat-expansion-panel-body {
+  transition: background 0.3s ease;
+}
+
+   body {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      background: #f5f5f5;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      display: flex;
+      gap: 20px; }
+
+    .box {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .box label {
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    textarea {
+      width: 250px;
+      height: 200px;
+      resize: none;
+      padding: 10px;
+      font-size: 14px;
+    }
+
+mat-card {
+  max-width: 100%;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  background: #ffffff;
+}
+
+.box {
+  background-color: #1e1e1e; /* dark background */
+  color: #00ff00;            /* green text for values */
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #444;    /* subtle border */
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  max-height: 300px;          /* optional: limit height */
+  overflow: auto;             /* scroll if content is large */
+  white-space: pre-wrap;      /* preserve formatting and wrap long lines */
+}
+
+.box textarea {
+  width: 100%;
+  height: 200px;
+  background-color: #1e1e1e;
+  color: #00ff00;
+  border: 1px solid #444;
+  border-radius: 8px;
+  padding: 8px;
+  font-family: 'Courier New', monospace;
+  font-size: 10px;
+  resize: vertical; /* allow vertical resizing */
+}
+
+.mat-expansion-panel {
+  position: relative;
+}
+
+.copy-btn {
+  position:absolute;
+  top: 8px;
+  right: 20px;
+  z-index: 2; /* ensures it sits above content */
+}
+
+.box {
+  border-radius: 6px;
+  padding: 12px;
+  margin-top: 8px;
+  white-space: pre-wrap; /* keep formatting */
+}

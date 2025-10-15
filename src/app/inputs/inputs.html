@@ -1,0 +1,86 @@
+<h3>Configuration Generation Tool </h3>
+<div class="inputs-row">
+  <div class="input-container">
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Competitor URL</mat-label>
+      <input matInput placeholder="Enter Website URL" [(ngModel)]="websiteUrl" name="websiteUrl" />
+    </mat-form-field>
+  </div>
+
+  <div class="input-container1">
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Competitor Name</mat-label>
+      <input matInput placeholder="Competitor Name" [(ngModel)]="compname" name="compname" />
+    </mat-form-field>
+  </div>
+
+  <div class="input-container1">
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Search Record Xpath</mat-label>
+      <input matInput placeholder="Competitor Name" [(ngModel)]="xpath" name="xpath" />
+    </mat-form-field>
+  </div>
+
+  <!-- <div class="input-container1">
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Search Record Xpath</mat-label>
+      <input matInput placeholder="Competitor Name" [(ngModel)]="xpath" name="xpath" />
+    </mat-form-field>
+  </div> -->
+
+</div>
+
+<mat-card>
+    <h4>Select Search Keys:</h4>
+<div class="checkbox-container">  
+  <div *ngFor="let key of availableKeys">
+    <mat-checkbox (change)="toggleKey(key, $event)">
+      {{ key }}
+    </mat-checkbox>
+  </div>
+</div>
+  <!-- <button mat-raised-button color="primary" (click)="onSubmitAFM($event)">
+    Submit
+  </button> -->
+</mat-card>
+
+<mat-card>
+    <h4>Select Match Keys:</h4>
+<div class="checkbox-container">  
+  <div *ngFor="let key of RIavailableKeys">
+    <mat-checkbox (change)="toggleKey1(key, $event)">
+      {{ key }}
+    </mat-checkbox>
+  </div>
+</div>
+  <!-- <button mat-raised-button color="primary" (click)="onSubmitRI($event)">
+    Submit
+  </button> -->
+</mat-card>
+ <button mat-raised-button color="primary" (click)="onSubmit($event)">
+    Submit
+  </button>
+
+<mat-progress-bar *ngIf="loading" mode="indeterminate" color="primary"></mat-progress-bar>
+<mat-progress-bar *ngIf="ri_loading" mode="indeterminate" color="primary"></mat-progress-bar>
+
+<!-- Display JSON response -->
+ <app-afm [res]="res" *ngIf="res"></app-afm>
+
+
+<!-- <mat-card>
+    <h4>Select Match Keys:</h4>
+<div class="checkbox-container">  
+  <div *ngFor="let key of RIavailableKeys">
+    <mat-checkbox (change)="toggleKey1(key, $event)">
+      {{ key }}
+    </mat-checkbox>
+  </div>
+</div>
+  <button mat-raised-button color="primary" (click)="onSubmitRI($event)">
+    Submit
+  </button>
+</mat-card> -->
+
+ <app-ri [res1]="res1" *ngIf="res1"></app-ri>
+
